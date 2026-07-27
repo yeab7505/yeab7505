@@ -109,6 +109,8 @@ I am looking for opportunities where I can contribute to impactful AI and Machin
 ## 📫 Connect With Me
 
 GitHub: https://github.com/yeab7505
+Email: yabu15t@gmail.com
+
 
 ---
 
