@@ -1,6 +1,6 @@
 # Hi, I'm Yeabsira Tariku 👋
 
-### Machine Learning Engineer | AI Developer | Quantitative Finance Enthusiast
+### Machine Learning Engineer | Quantitative Finance Enthusiast
 
 I am a Biomedical Engineering student passionate about building intelligent systems using **Machine Learning, Artificial Intelligence, and Data Science**.
 
