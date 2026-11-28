@@ -1,17 +1,24 @@
 # Hi, I'm Yeabsira Tariku 👋
 
-### Machine Learning Engineer | Quantitative Finance Enthusiast
+### AI Red Teamer — Electrical Engineering | ML Engineer | Biomedical Engineering @ AAiT
 
-I am a Biomedical Engineering student passionate about building intelligent systems using **Machine Learning, Artificial Intelligence, and Data Science**.
+I find where frontier language models break. At **Turing**, I design and harden adversarial **electrical-engineering** tasks that are accepted only if frontier models **fail at Pass@1**
+while a reference solution still passes.
 
-My interests revolve around applying AI to real-world problems, from healthcare and financial markets to autonomous decision-making systems.
+Alongside red teaming, I build ML systems for healthcare and financial markets, and I direct and audit autonomous AI research agents.
 
-Currently exploring:
-- Machine Learning & Deep Learning
-- Large Language Models (LLMs) and AI Agents
-- Quantitative Finance & Algorithmic Trading
-- Market Regime Detection and Statistical Modeling
-- AI-driven decision support systems
+## 🔴 AI Red Teaming & Evaluation
+
+- **Adversarial task design (EE):** RF/microwave filters, power cables, transformer diagnostics,
+  grid inertia, IC-package macromodels, control systems
+- **Failure-mode engineering:** hidden non-unique solutions, rare extreme cases, and near-bound
+  measurement error that breaks standard fitting pipelines
+- **Attacker-style "kill tests":** simulating the shortcuts a model would try before a task ships
+- **Grader & verifier hardening:** leakage/shortcut audits, cheat-trial checks, randomized hidden
+  tests, malformed-output controls, reproducible Docker environments
+- **Trajectory review:** separating real reasoning failures from ambiguity or harness faults
+- **Agent auditing:** writing specs for autonomous AI research agents and judging whether their
+  outputs actually answer the question
 
 
 ## 🚀 Featured Projects
