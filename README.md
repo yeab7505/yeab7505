@@ -1,6 +1,6 @@
 # Hi, I'm Yeabsira Tariku 👋
 
-### AI Red Teamer — Electrical Engineering | ML Engineer | Biomedical Engineering @ AAiT
+### AI Red Teamer — Electrical Engineering | ML Engineer @ AAiT
 
 I find where frontier language models break. At **Turing**, I design and harden adversarial **electrical-engineering** tasks that are accepted only if frontier models **fail at Pass@1**
 while a reference solution still passes.
